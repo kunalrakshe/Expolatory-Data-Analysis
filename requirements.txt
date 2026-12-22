@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+
+
+
+
+Explanation:
+Library	      Usage
+pandas	      Data cleaning and analysis
+numpy	      Mathematical operations
+matplotlib    Charts and graphs
+seaborn	      Statistical visualizations
+jupyter	      Run notebook files
